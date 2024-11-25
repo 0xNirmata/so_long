@@ -2,9 +2,10 @@
 
 size_t	ft_strlen(const char *s)
 {
-	const char	*move = s;
+	size_t	i;
 
-	while (*move)
-		move++;
-	return (move - s);
+	i = 0;
+	while (*s++)
+		i++;
+	return (i);
 }

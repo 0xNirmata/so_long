@@ -4,22 +4,6 @@
 # include <stdlib.h>
 # include <stdarg.h>
 # include <unistd.h>
-# include <fcntl.h>
-
-# ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 10
-# endif
-
-/* Ft_printf */
-int		ft_printf(const char *format, ...);
-int		pf_putchar(char c);
-int		pf_putstr(char *str);
-int		pf_putnbr(long n);
-void	pf_puthex(char c, int *count, unsigned long n);
-void	pf_putadr(void *adr, int *count);
-
-/* Get_next_line */
-char	*get_next_line(int fd);
 
 /* Character operations */
 int		ft_isalpha(int c);
@@ -62,5 +46,13 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*));
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 char	*ft_strnstr(const char *big, const char *little, size_t len);
+
+/* Ft_printf */
+int		ft_printf(const char *format, ...);
+int		pf_putchar(char c);
+int		pf_putstr(char *str);
+int		pf_putnbr(long n);
+void	pf_puthex(char c, int *count, unsigned long n);
+void	pf_putadr(void *adr, int *count);
 
 #endif /* LIBFT_H */

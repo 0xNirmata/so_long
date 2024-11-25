@@ -4,10 +4,8 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 {
 	char	*sub;
 	size_t	slen;
-	size_t	i;
 
 	slen = ft_strlen(s);
-	i = 0;
 	if (start >= slen)
 		return (ft_strdup(""));
 	if (len > slen - start)
@@ -15,11 +13,6 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	sub = (char *)malloc((len + 1) * sizeof(char));
 	if (!sub)
 		return (sub);
-	while (i < len)
-	{
-		sub[i] = s[start + i];
-		i++;
-	}
-	sub[i] = '\0';
+	ft_strlcpy(sub, s + start, len + 1);
 	return (sub);
 }
