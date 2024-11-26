@@ -11,6 +11,6 @@
 # include <mlx.h>
 
 void	so_long(char *map_name);
-char	**parsing_map(char *map_name);
+//char	**parsing_map(char *map_name);
 
 #endif /* SO_LONG_H */
