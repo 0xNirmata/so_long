@@ -16,5 +16,6 @@ int	main(int ac, char **av)
 		map_file);
 		return (1);
 	}
+	so_long(map_file);
 	return (0);
 }

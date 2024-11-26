@@ -1,8 +1,13 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 
+# ifndef BUFFER_SIZE
+#  define BUFFER_SIZE 10
+# endif
+
 # include <stdlib.h>
 # include <stdarg.h>
+# include <fcntl.h>
 # include <unistd.h>
 
 /* Character operations */
@@ -54,5 +59,12 @@ int		pf_putstr(char *str);
 int		pf_putnbr(long n);
 void	pf_puthex(char c, int *count, unsigned long n);
 void	pf_putadr(void *adr, int *count);
+
+/* Get_next_line */
+char	*get_next_line(int fd);
+char	*gnl_substr(const char *s, unsigned int start, size_t len);
+char	*gnl_substr(const char *s, unsigned int start, size_t len);
+char	*gnl_strdup(const char *s);
+char	*gnl_strjoin(char const *s1, char const *s2);
 
 #endif /* LIBFT_H */
