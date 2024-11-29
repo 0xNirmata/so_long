@@ -1,8 +1,8 @@
 #ifndef SO_LONG_H
 # define SO_LONG_H
 
-# define EMPTY_SPACE 0
-# define WALLS 1
+# define EMPTY_SPACE '0'
+# define WALLS '1'
 # define COLLECTIBLE 'C'
 # define ESCAPE 'E'
 # define SPAWN 'P'
@@ -12,6 +12,7 @@
 
 void	so_long(char *map_name);
 char	**parsing_map(char *map_name);
-void	free_tab(char **tab, int numLines);
+void	check_map_rules(char **map);
+void	free_tab(char **tab);
 
 #endif /* SO_LONG_H */
