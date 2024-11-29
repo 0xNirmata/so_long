@@ -10,9 +10,9 @@
 # include <libft.h>
 # include <mlx.h>
 
-void	so_long(char *map_name);
+char	**so_long(char *map_name);
 char	**parsing_map(char *map_name);
 void	check_map_rules(char **map);
-void	free_tab(char **tab);
+void	free_tab(char **tab, int exit_status);
 
 #endif /* SO_LONG_H */

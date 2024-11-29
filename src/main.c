@@ -3,6 +3,7 @@
 int	main(int ac, char **av)
 {
 	char	*map_file;
+	char	**map;
 
 	if (ac != 2)
 	{
@@ -16,6 +17,6 @@ int	main(int ac, char **av)
 		map_file);
 		return (1);
 	}
-	so_long(map_file);
-	return (0);
+	map = so_long(map_file);
+	free_tab(map, EXIT_SUCCESS);
 }

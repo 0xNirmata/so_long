@@ -1,6 +1,6 @@
 #include "../include/so_long.h"
 
-void	so_long(char *map_name)
+char	**so_long(char *map_name)
 {
 	char	**map;
 
@@ -10,5 +10,6 @@ void	so_long(char *map_name)
 	// 2. Create mlx window etc
 	// 3. print the map on the window
 	// 4. make it all playable
-	free_tab(map);
+	ft_printf("Program finished well");
+	return (map);
 }
