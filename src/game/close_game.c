@@ -20,7 +20,7 @@ int	free_memory(t_game *game)
 	return (0);
 }
 
-void	close_game(t_game *game)
+int	close_game(t_game *game)
 {
 	ft_printf(CYAN"Movements: %d\n"RESET, game->cmove);
 	free_memory(game);
