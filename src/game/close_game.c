@@ -9,7 +9,7 @@ void	destroy_img(t_game *game)
 	mlx_destroy_image(game->mlx, game->coin.xpm_ptr);
 }
 
-void	free_memory(t_game *game)
+int	free_memory(t_game *game)
 {
 	//destroy_img(game);
 	free_map(game);
@@ -17,12 +17,13 @@ void	free_memory(t_game *game)
 	mlx_destroy_display(game->mlx);
 	free(game->mlx);
 	free(game);
+	return (0);
 }
 
 void	close_game(t_game *game)
 {
 	ft_printf(CYAN"Movements: %d\n"RESET, game->cmove);
 	free_memory(game);
-	ft_printf(RED"GAME closed\n"RESET);
+	ft_printf(RED"GAME CLOSED\n"RESET);
 	exit(EXIT_SUCCESS);
 }

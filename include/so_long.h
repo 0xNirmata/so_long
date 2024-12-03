@@ -11,13 +11,13 @@
 # include "../minilibx_linux/mlx.h"
 
 /* IMG */
-# define PLAYER_PTH		"../assets/player.xpm"
+# define FLOOR_PTH		"../assets/floor.xpm"
 # define WALLS_PTH		"../assets/walls.xpm"
 # define COIN_PTH		"../assets/coins.xpm"
 # define EXIT_PTH		"../assets/exit.xpm"
-# define FLOOR_PTH		"../assets/floor.xpm"
+# define PLAYER_PTH		"../assets/player.xpm"
 
-# define IMG_SIZE		16
+# define IMG_SIZE		32
 
 /* MAP */
 # define FLOOR			'0'
@@ -93,7 +93,7 @@ void	close_game(t_game *game);
 void	check_char_in_map(t_game *game);
 void	destroy_img(t_game *game);
 void	free_map(t_game *game);
-void	free_memory(t_game *game);
+int	free_memory(t_game *game);
 void	error_msg(char *msg, t_game *game);
 
 #endif /* SO_LONG_H */
