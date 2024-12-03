@@ -43,7 +43,6 @@ int	main(int ac, char **av)
 	check_char_in_map(game);
 	init_game(game);
 	init_imgs(game);
-	ft_printf("sprite x: %d ;; sprite y: %d\n", game->floor.x, game->floor.y);
 	ft_printf("sprite x: %d ;; sprite y: %d\n", \
 	((x % game->floor.x) * IMG_SIZE), ((x / game->floor.y) * IMG_SIZE));
 	mlx_put_image_to_window(game->mlx, game->mlx_win, game->floor.xpm_ptr, \
