@@ -1,5 +1,12 @@
 #include "../../include/so_long.h"
 
+void	check_map_validity(t_game *game)
+{
+	check_char_in_map(game);
+	count_map_value(game);
+	verify_map_value(game);
+}
+
 void	free_map(t_game *game)
 {
 	int	i;

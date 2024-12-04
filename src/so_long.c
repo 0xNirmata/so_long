@@ -40,7 +40,7 @@ int	main(int ac, char **av)
 	check_arguments(ac, av, game);
 	init_map(game, av[1]);
 	init_vars(game);
-	check_char_in_map(game);
+	check_map_validity(game);
 	init_game(game);
 	init_imgs(game);
 	ft_printf("sprite x: %d ;; sprite y: %d\n", \
