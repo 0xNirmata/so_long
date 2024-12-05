@@ -13,9 +13,9 @@
 /* IMG */
 # define FLOOR_PTH		"assets/floor.xpm"
 # define WALLS_PTH		"assets/wall.xpm"
-//# define COIN_PTH		"assets/coin.xpm"
+# define COIN_PTH		"assets/coin.xpm"
 //# define EXIT_PTH		"assets/exit.xpm"
-//# define PLAYER_PTH		"assets/player.xpm"
+# define PLAYER_PTH		"assets/player.xpm"
 
 # define IMG_SIZE		32
 

@@ -4,9 +4,9 @@ void	destroy_img(t_game *game)
 {
 	mlx_destroy_image(game->mlx, game->floor.xpm_ptr);
 	mlx_destroy_image(game->mlx, game->wall.xpm_ptr);
-/*	mlx_destroy_image(game->mlx, game->coin.xpm_ptr);
-	mlx_destroy_image(game->mlx, game->exit.xpm_ptr);
-	mlx_destroy_image(game->mlx, game->player.xpm_ptr);*/
+	mlx_destroy_image(game->mlx, game->coin.xpm_ptr);
+	/*mlx_destroy_image(game->mlx, game->exit.xpm_ptr);*/
+	mlx_destroy_image(game->mlx, game->player.xpm_ptr);
 
 }
 
