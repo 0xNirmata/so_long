@@ -45,6 +45,6 @@ void	init_imgs(t_game *game)
 	game->floor = new_img(mlx, FLOOR_PTH, game);
 	game->wall = new_img(mlx, WALLS_PTH, game);
 	game->coin = new_img(mlx, COIN_PTH, game);
-	//game->exit = new_img(mlx, EXIT_PTH, game);
+	game->exit = new_img(mlx, EXIT_PTH, game);
 	game->player = new_img(mlx, PLAYER_PTH, game);
 }
