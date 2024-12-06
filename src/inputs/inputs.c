@@ -2,8 +2,19 @@
 
 int	input_handling(int keycode, t_game *game)
 {
-	//ft_printf(MAGENTA"key -> %c ;; keycode -> %d\n"RESET, keycode, keycode);
 	if (keycode == KEY_Q || keycode == KEY_ESC)
 		close_game(game);
+	if (keycode == KEY_A)
+		horizontal_movement(game, \
+		game->map.player_pos.x, &game->map.player_pos.y, -1);
+	if (keycode == KEY_D)
+		horizontal_movement(game, \
+		game->map.player_pos.x, &game->map.player_pos.y, 1);
+	if (keycode == KEY_W)
+		vertical_movement(game, \
+		&game->map.player_pos.x, game->map.player_pos.y, -1);
+	if (keycode == KEY_S)
+		vertical_movement(game, \
+		&game->map.player_pos.x, game->map.player_pos.y, 1);
 	return (0);
 }

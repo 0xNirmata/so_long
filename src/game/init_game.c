@@ -17,7 +17,8 @@ void	init_vars(t_game *game)
 	game->map.player = 0;
 	game->map.coin = 0;
 	game->map.exit = 0;
-	game->map.player = 0;
+	game->map.player_pos.x = 0;
+	game->map.player_pos.y = 0;
 }
 
 void	init_game(t_game *game)

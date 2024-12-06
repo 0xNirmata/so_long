@@ -25,10 +25,7 @@ static void	check_arguments(int ac, char **av, t_game *game)
 int	main(int ac, char **av)
 {
 	t_game	*game;
-	//int		x;
 
-	//x = 0;
-	ft_printf("\n");
 	ft_printf(CYAN"\
 .▄▄ ·       ▄▄▌         ▐ ▄  ▄▄ • \n\
 ▐█ ▀. ▪     ██•  ▪     •█▌▐█▐█ ▀ ▪\n\
@@ -46,6 +43,7 @@ int	main(int ac, char **av)
 	render_map(game);
 	mlx_hook(game->mlx_win, KeyPress, KeyPressMask, input_handling, game);
 	mlx_hook(game->mlx_win, DestroyNotify, ButtonPressMask, close_game, game);
+	mlx_loop_hook(game->mlx, render_map, game);
 	mlx_loop(game->mlx);
 	free_memory(game);
 	return (0);

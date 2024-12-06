@@ -1,6 +1,6 @@
 #include "../../include/so_long.h"
 
-static void	render_sprite(t_game *game, t_img sprite, int x, int y)
+void	render_sprite(t_game *game, t_img sprite, int x, int y)
 {
 	mlx_put_image_to_window(game->mlx, game->mlx_win, \
 	sprite.xpm_ptr, y * sprite.y, x * sprite.x);
@@ -20,7 +20,7 @@ static void	identify_sprite(t_game *game, char c, int x, int y)
 		render_sprite(game, game->player, x, y);
 }
 
-void	render_map(t_game *game)
+int	render_map(t_game *game)
 {
 	int	x;
 	int	y;
@@ -36,4 +36,5 @@ void	render_map(t_game *game)
 		}
 		y++;
 	}
+	return (0);
 }
