@@ -16,7 +16,7 @@ void	horizontal_movement(t_game *game, int x, int *y, int step)
 		*y += step;
 		game->map.map[x][*y] = PLAYER;
 		game->cmove++;
-		ft_printf(CYAN"Movements: %d\n"RESET, game->cmove);
+		ft_printf(GREEN"Movements: %d\n"RESET, game->cmove);
 	}
 }
 
@@ -36,6 +36,6 @@ void	vertical_movement(t_game *game, int *x, int y, int step)
 		*x += step;
 		game->map.map[*x][y] = PLAYER;
 		game->cmove++;
-		ft_printf(CYAN"Movements: %d\n"RESET, game->cmove);
+		ft_printf(GREEN"Movements: %d\n"RESET, game->cmove);
 	}
 }
