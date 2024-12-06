@@ -8,10 +8,10 @@
 # include <X11/X.h>
 # include <X11/keysym.h>
 # include "../libft/libft.h"
-# include "../minilibx_linux/mlx.h"
+# include "mlx.h"
 
 /* IMG */
-# define FLOOR_PTH		"assets/floor.xpm"
+# define FLOOR_PTH		"assets/floors.xpm"
 # define WALLS_PTH		"assets/wall.xpm"
 # define COIN_PTH		"assets/coin.xpm"
 # define EXIT_PTH		"assets/exit.xpm"
