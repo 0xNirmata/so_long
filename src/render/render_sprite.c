@@ -31,6 +31,7 @@ int	render_map(t_game *game)
 		x = 0;
 		while (game->map.map[y][x])
 		{
+			//ft_printf("Test: %c (%d, %d)\n", game->map.map[y][x], y, x);
 			identify_sprite(game, game->map.map[y][x], y, x);
 			x++;
 		}
