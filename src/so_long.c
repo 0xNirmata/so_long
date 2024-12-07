@@ -42,7 +42,7 @@ int	main(int ac, char **av)
 	init_imgs(game);
 	render_map(game);
 	mlx_hook(game->mlx_win, KeyPress, KeyPressMask, input_handling, game);
-	mlx_hook(game->mlx_win, DestroyNotify, ButtonPressMask, close_game, game);
+	mlx_hook(game->mlx_win, DestroyNotify, ButtonPressMask, free_memory, game);
 	mlx_loop_hook(game->mlx, render_map, game);
 	mlx_loop(game->mlx);
 	free_memory(game);

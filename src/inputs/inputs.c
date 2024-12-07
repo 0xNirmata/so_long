@@ -3,7 +3,7 @@
 int	input_handling(int keycode, t_game *game)
 {
 	if (keycode == KEY_Q || keycode == KEY_ESC)
-		close_game(game);
+		free_memory(game);
 	if (keycode == KEY_A)
 		horizontal_movement(game, \
 		game->map.player_pos.x, &game->map.player_pos.y, -1);
