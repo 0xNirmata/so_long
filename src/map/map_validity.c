@@ -21,6 +21,7 @@ static void	check_walls(t_game *game)
 			|| game->map.map[i][ligne_len] != WALLS)
 			error_msg("Map is not surrounded by walls.", game);
 	}
+	path_finder(game, game->map);
 }
 
 void	verify_map_value(t_game *game)
