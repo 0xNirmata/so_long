@@ -24,7 +24,7 @@ void	init_vars(t_game *game)
 void	init_game(t_game *game)
 {
 	game->mlx = mlx_init();
-	if (!game->mlx)
+	if (game->mlx == NULL)
 		error_msg("Mlx ptr couldn't be created.", game);
 	game->mlx_win = mlx_new_window(game->mlx, \
 	(game->map.columns * IMG_SIZE), (game->map.row * IMG_SIZE), "so_long");
