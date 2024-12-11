@@ -25,7 +25,7 @@ void	vertical_movement(t_game *game, int *x, int y, int step)
 	if (game->map.map[*x + step][y] != WALLS)
 	{
 		if (game->map.map[*x + step][y] == COIN)
-		game->map.coin--;
+			game->map.coin--;
 		if (game->map.map[*x + step][y] == EXIT \
 		&& game->map.coin == 0)
 			close_game(game);

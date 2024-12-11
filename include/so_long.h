@@ -60,8 +60,6 @@ typedef struct s_map
 	char	**map;
 	int		row;
 	int		columns;
-	int		floor;
-	int		wall;
 	int		coin;
 	int		exit;
 	int		player;

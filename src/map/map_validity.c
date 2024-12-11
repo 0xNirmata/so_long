@@ -28,8 +28,8 @@ void	verify_map_value(t_game *game)
 {
 	if (game->map.player != 1)
 		error_msg("The game can handle only one player", game);
-	if (game->map.exit == 0)
-		error_msg("The game should have atleast one exit", game);
+	if (game->map.exit != 1)
+		error_msg("The game should have only one exit", game);
 	if (game->map.coin == 0)
 		error_msg("The game should have atleast one coin", game);
 	check_walls(game);
@@ -46,11 +46,7 @@ void	count_map_value(t_game *game)
 		j = -1;
 		while (++j < game->map.columns)
 		{
-			if (game->map.map[i][j] == FLOOR)
-				game->map.floor++;
-			else if (game->map.map[i][j] == WALLS)
-				game->map.wall++;
-			else if (game->map.map[i][j] == COIN)
+			if (game->map.map[i][j] == COIN)
 				game->map.coin++;
 			else if (game->map.map[i][j] == EXIT)
 				game->map.exit++;
