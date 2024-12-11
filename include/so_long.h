@@ -35,6 +35,11 @@
 # define KEY_S			115
 # define KEY_D			100
 
+# define KEY_UP			65362
+# define KEY_DOWN		65364
+# define KEY_RIGHT		65363
+# define KEY_LEFT		65361
+
 /* COLOR */
 # define RED			"\033[0;31m"
 # define WHITE			"\x1B[37m"
