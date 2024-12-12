@@ -1,4 +1,4 @@
-#include "../include/so_long.h"
+#include "so_long.h"
 
 static void	check_arguments(int ac, char **av, t_game *game)
 {

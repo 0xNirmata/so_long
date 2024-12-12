@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 t_img	new_img(void *mlx, char *img_path, t_game *game)
 {

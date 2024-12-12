@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 int	input_handling(int keycode, t_game *game)
 {

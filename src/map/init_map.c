@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 void	check_map_validity(t_game *game)
 {
@@ -77,4 +77,5 @@ void	init_map(t_game *game, char *map_name)
 	game->map.map = ft_split(map_temp, '\n');
 	game->map_alloc = 1;
 	free(map_temp);
+	close(fd);
 }

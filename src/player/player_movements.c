@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 void	horizontal_movement(t_game *game, int x, int *y, int step)
 {

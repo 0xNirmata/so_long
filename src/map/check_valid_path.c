@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 void	free_map_copy(char **map, int index)
 {

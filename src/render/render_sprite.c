@@ -1,4 +1,4 @@
-#include "../../include/so_long.h"
+#include "so_long.h"
 
 void	render_sprite(t_game *game, t_img sprite, int x, int y)
 {

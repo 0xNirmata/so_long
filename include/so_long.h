@@ -7,7 +7,7 @@
 # include <fcntl.h>
 # include <X11/X.h>
 # include <X11/keysym.h>
-# include "../libft/libft.h"
+# include "libft.h"
 # include "mlx.h"
 
 /* IMG */
