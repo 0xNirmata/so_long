@@ -40,6 +40,8 @@ int	ft_printf(const char *format, ...)
 	va_list	args;
 
 	count_char = 0;
+	if (!format)
+		return (-1);
 	va_start(args, format);
 	parse_arguments(format, &count_char, args);
 	va_end(args);
