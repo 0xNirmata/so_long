@@ -1,4 +1,8 @@
 .vscode
 roadmap
 *.o
-so_long
+*.d
+/so_long
+/obj/
+/libft/libft.a
+/minilibx-linux/
